@@ -1,0 +1,1 @@
+![Preview Image](https://raw.githubusercontent.com/tomastoews/Animated-Menu/master/preview.jpg)
